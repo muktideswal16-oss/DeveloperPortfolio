@@ -1,37 +1,60 @@
-# System Profile
+# Linux System Profile
 
-| Component | Specification |
+## 1. Operating System
+
+- Operating System: Ubuntu 26.10
+- Environment: UTM Virtual Machine
+- Kernel: Linux 7.3.0-9-generic
+- Architecture: ARM64 (aarch64)
+
+## 2. Hardware Information
+
+| Component | Details |
 |---|---|
-| CPU Model | (output of `lscpu | grep "Model name"`) |
-| CPU Cores | (output of `nproc`) |
-| Total RAM | (from `free -h`, e.g. 15Gi) |
-| Available RAM | (from `free -h`) |
-| Primary Storage | (from `lsblk`, e.g. 512GB SSD) |
-| OS | (e.g. Ubuntu 24.04 LTS) |
-| Kernel Version | (from `uname -r`) |
+| CPU Architecture | ARM64 (aarch64) |
+| Allocated CPU Cores | 2 |
+| Threads per Core | 1 |
+| CPU Model | Not reported by the virtual machine |
+| Allocated RAM | 3.3 GiB |
+| Available RAM | Approximately 1.0 GiB |
+| Swap | 3.8 GiB |
+| Virtual Disk | 64 GB |
+| Root Partition | 62.9 GB |
 
-## Binary Number Representation
+## 3. System Commands Used
 
-**Decimal 75 → Binary**
+- `lscpu` - Displays CPU information.
+- `free -h` - Displays memory usage.
+- `lsblk` - Lists block storage devices.
+- `uname -a` - Displays kernel and system information.
+- `ls -la ~` - Lists files in the home directory.
+- `ps aux | head -10` - Displays the first 10 process entries.
+- `df -h` - Displays disk space usage.
 
-| Division | Quotient | Remainder |
-|---|---|---|
-| 75 ÷ 2 | 37 | 1 |
-| 37 ÷ 2 | 18 | 1 |
-| 18 ÷ 2 | 9 | 0 |
-| 9 ÷ 2 | 4 | 1 |
-| 4 ÷ 2 | 2 | 0 |
-| 2 ÷ 2 | 1 | 0 |
-| 1 ÷ 2 | 0 | 1 |
+Command outputs are saved in `commands_output.txt`.
 
-Reading remainders bottom-up: **75 = 1001011₂**
+## 4. Number System Conversion
 
-**Binary 110101 → Decimal (positional weights)**
+### Decimal 75 to Binary
 
-| Bit | 1 | 1 | 0 | 1 | 0 | 1 |
-|---|---|---|---|---|---|---|
-| Weight | 2⁵=32 | 2⁴=16 | 2³=8 | 2²=4 | 2¹=2 | 2⁰=1 |
+75 = 64 + 8 + 2 + 1
 
-32 + 16 + 0 + 4 + 0 + 1 = **53**
+Therefore, 75 in binary = 1001011.
 
-**Why computers use binary:** Electronic circuits reliably distinguish only two states (voltage on/off), so representing data as 1s and 0s is the most stable and error-resistant way to store and process information.
+### Binary 110101 to Decimal
+
+(1 × 32) + (1 × 16) + (0 × 8) + (1 × 4) + (0 × 2) + (1 × 1)
+
+= 32 + 16 + 4 + 1
+
+= 53
+
+Therefore, 110101 in binary = 53 in decimal.
+
+## 5. Why Computers Use Binary
+
+Computers use binary because digital electronic circuits work with two basic states: ON and OFF. These states are represented by 1 and 0. Binary makes data storage, processing, and communication reliable.
+
+## 6. Virtualization Note
+
+Ubuntu is running inside a UTM virtual machine on an Apple Silicon Mac. The CPU, RAM, and disk information shown by Linux represents the resources allocated to the virtual machine, not the complete physical specifications of the Mac.

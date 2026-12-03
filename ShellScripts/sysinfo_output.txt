@@ -1,0 +1,20 @@
+======================================
+ System Information Report
+ Name: Mukti Deswal | Roll: 2601060117
+ Date: Thu Dec  3 02:51:07 PM IST 2026
+======================================
+
+CPU Model:
+  -
+CPU Cores: 2
+
+Memory (total / used):
+  Total: 3.3Gi  Used: 2.3Gi  Available: 1.0Gi
+
+Top 3 processes by CPU usage:
+  PID: 2888  CPU: 2.4%  Command: /usr/bin/gnome-shell
+  PID: 4718  CPU: 1.8%  Command: /usr/bin/ptyxis
+  PID: 3751  CPU: 1.5%  Command: /usr/bin/speech-dispatcher
+
+======================================
+Report generated successfully.

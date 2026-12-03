@@ -1,71 +1,133 @@
-=== ls -la ~ ===
-total 136
-drwxr-x---+ 40 muktideswal  staff   1280 Dec  2 12:34 .
-drwxr-xr-x   5 root         admin    160 Nov 27 19:49 ..
--r--------   1 muktideswal  staff      7 Sep 25 22:34 .CFUserTextEncoding
--rw-r--r--@  1 muktideswal  staff  14340 Dec  2 12:38 .DS_Store
-drwx------+  2 muktideswal  staff     64 Dec  1 13:51 .Trash
-drwxr-xr-x@  4 muktideswal  staff    128 Nov 19 15:30 .antigravity-ide
-drwxr-xr-x@  3 muktideswal  staff     96 Nov 17 14:00 .cache
-drwxr-xr-x@  4 muktideswal  staff    128 Sep 28 07:32 .config
-drwx------@  6 muktideswal  staff    192 Oct 23 10:30 .copilot
-drwxr-xr-x@  8 muktideswal  staff    256 Nov 19 15:30 .gemini
--rw-r--r--   1 muktideswal  staff     90 Nov  2 20:37 .gitconfig
-drwxr-xr-x   3 muktideswal  staff     96 Sep 29 20:02 .idlerc
--rw-------   1 muktideswal  staff     20 Nov  2 21:14 .lesshst
-drwxr-xr-x@  3 muktideswal  staff     96 Sep 28 07:32 .local
--rw-------   1 muktideswal  staff     45 Sep 28 08:06 .node_repl_history
-drwxr-xr-x@  5 muktideswal  staff    160 Sep 28 08:02 .npm
--rw-r--r--@  1 muktideswal  staff     26 Sep 28 07:32 .profile
-drwxr-xr-x@  6 muktideswal  staff    192 Oct  8 10:28 .vscode
-drwxr-xr-x@  3 muktideswal  staff     96 Sep 28 07:20 .vscode-shared
--rw-r--r--   1 muktideswal  staff    332 Oct 10 09:51 .zprofile
--rw-r--r--   1 muktideswal  staff    166 Sep 28 07:31 .zprofile.pysave
--rw-------@  1 muktideswal  staff   6179 Dec  2 12:32 .zsh_history
-drwx------   5 muktideswal  staff    160 Dec  2 12:09 .zsh_sessions
--rw-r--r--@  1 muktideswal  staff     26 Sep 28 07:32 .zshrc
-drwx------@  9 muktideswal  staff    288 Nov  7 12:17 Applications
-drwx------@ 15 muktideswal  staff    480 Dec  2 12:45 Desktop
-drwx------@  5 muktideswal  staff    160 Nov 21 16:24 Documents
-drwx------+ 47 muktideswal  staff   1504 Dec  2 12:36 Downloads
-lrwx------   1 muktideswal  staff     75 Dec  1 13:50 Google Drive -> /Users/muktideswal/Library/CloudStorage/GoogleDrive-muktideswal16@gmail.com
-drwx------@ 91 muktideswal  staff   2912 Nov 28 16:36 Library
-drwx------   4 muktideswal  staff    128 Sep 26 17:54 Movies
-drwx------+  4 muktideswal  staff    128 Sep 26 17:53 Music
-drwx------+  5 muktideswal  staff    160 Sep 25 22:54 Pictures
-drwxr-xr-x+  4 muktideswal  staff    128 Sep 25 22:34 Public
-drwxr-xr-x   3 muktideswal  staff     96 Nov  2 20:37 cse103_lab
--rw-r--r--@  1 muktideswal  staff    134 Oct  7 07:58 oython revise
--rw-r--r--   1 muktideswal  staff     90 Sep 28 08:06 package-lock.json
-drwxr-xr-x   7 muktideswal  staff    224 Oct  6 20:18 python
-drwxr-xr-x   4 muktideswal  staff    128 Nov  4 14:50 sem 3 bca ai and ds
--rw-r--r--@  1 muktideswal  staff    229 Oct  6 08:25 shradha.html
+===== SYSTEM INFORMATION =====
 
-=== ps aux | head -10 ===
-USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
-muktideswal       1066  30.8  0.9 494564624 147136   ??  S     1:50PM  13:04.20 /Applications/Google Drive.app/Contents/MacOS/Google Drive --single_process --parent_version=134.0.1.0 --crash_handler_token=inherited
-muktideswal       6004  17.7  3.1 2008805216 523936   ??  S    12:34PM   0:26.29 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer) --type=renderer --user-data-dir=/Users/muktideswal/Library/Application Support/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-path=/Applications/Visual Studio Code.app/Contents/Resources/app --enable-sandbox --enable-blink-features=HighlightAPI --max-active-webgl-contexts=32 --disable-blink-features=FontMatchingCTMigration, --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=20 --time-ticks-at-unix-epoch=-1796177696861009 --launch-time-ticks=17181002710 --shared-files --field-trial-handle=1718379636,r,2383044498941096768,13932945378614695072,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,UpdateCompositorMemoryPolicyOnScreenChange --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,570518640339204343,7627010744396002362,4 --trace-process-track-uuid=3190709005052708474 --vscode-window-config=vscode:ed050a89-2a84-4641-b841-f94db533d068 --seatbelt-client=47
-_windowserver      417  12.6  0.6 490216720 102192   ??  Ss    1:50PM  51:45.60 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
-root               386   5.3  0.1 488843680  13648   ??  Ss    1:50PM   0:25.81 /usr/libexec/opendirectoryd
-muktideswal       3313   4.5  0.7 540017760 110432   ??  S    11:22AM   0:38.02 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=gpu-process --user-data-dir=/Users/muktideswal/Library/Application Support/Code --gpu-preferences=UAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAOAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAABgAAAAAAAAAGAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,2383044498941096768,13932945378614695072,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,UpdateCompositorMemoryPolicyOnScreenChange --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,570518640339204343,7627010744396002362,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=29
-muktideswal        682   2.1  0.2 488898560  36336   ??  S     1:50PM   2:16.08 /System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent
-muktideswal       6283   1.8  2.1 590652080 347568   ??  S    12:38PM   0:28.53 /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
-root               385   1.8  0.1 488867008  13232   ??  Ss    1:50PM   0:00.17 /usr/libexec/xprotectd
-muktideswal       6338   1.6  2.4 2003182960 406160   ??  S    12:39PM   1:02.20 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.89/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --gpu-client-id=35 --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=35 --gpu-channel-request-start-time-ticks=17485641834 --launch-time-ticks=17485641984 --shared-files --metrics-shmem-handle=1752395122,r,2209920217858440479,9654883185844265561,1572864 --field-trial-handle=1718379636,r,4116600225139798777,5546893317478596511,262144 --variations-seed-version=20261201-170056.638000-production --pseudonymization-salt-handle=1935764596,r,1957290733793312574,8828118806046079734,4 --trace-process-track-uuid=3190709019108336209 --seatbelt-client=275
+===== lscpu =====
+Architecture:                            aarch64
+CPU op-mode(s):                          64-bit
+Byte Order:                              Little Endian
+CPU(s):                                  2
+On-line CPU(s) list:                     0,1
+Vendor ID:                               Apple
+Model name:                              -
+Model:                                   0
+Thread(s) per core:                      1
+Core(s) per cluster:                     2
+Socket(s):                               -
+Cluster(s):                              1
+Stepping:                                0x0
+BogoMIPS:                                48.00
+Flags:                                   fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint i8mm bf16 bti afp rpres ebf16
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0,1
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Vulnerable
+Vulnerability Spectre v1:                Mitigation; __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; CSV2, but not BHB
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
 
-=== df -h ===
-Filesystem                            Size    Used   Avail Capacity iused ifree %iused  Mounted on
-/dev/disk3s1s1                       460Gi    13Gi   365Gi     4%    487k  3.8G    0%   /
-devfs                                203Ki   203Ki     0Bi   100%     705     0  100%   /dev
-/dev/disk3s6                         460Gi   1.0Gi   365Gi     1%       1  3.8G    0%   /System/Volumes/VM
-/dev/disk3s2                         460Gi   9.6Gi   365Gi     3%    1.2k  3.8G    0%   /System/Volumes/Preboot
-/dev/disk3s4                         460Gi    77Mi   365Gi     1%      64  3.8G    0%   /System/Volumes/Update
-/dev/disk1s2                         550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
-/dev/disk1s1                         550Mi   5.9Mi   528Mi     2%      46  5.4M    0%   /System/Volumes/iSCPreboot
-/dev/disk1s3                         550Mi   5.8Mi   528Mi     2%     870  5.4M    0%   /System/Volumes/Hardware
-/dev/disk3s5                         460Gi    70Gi   365Gi    17%    735k  3.8G    0%   /System/Volumes/Data
-map auto_home                          0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
-/dev/disk3s3                         460Gi   1.9Gi   365Gi     1%      80  3.8G    0%   /Volumes/Recovery
-/Applications/Flipkart.app/Wrapper   460Gi    69Gi   366Gi    16%    726k  3.8G    0%   /private/var/folders/75/7plmmlqd4dv7wtgnf1wdrcs80000gn/X/3C1E2ED6-3BBA-5201-A3AE-472A57A1276C
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.3Gi       185Mi       119Mi       1.2Gi       1.0Gi
+Swap:          3.8Gi       174Mi       3.6Gi
 
-=== free -h ===
+===== lsblk =====
+NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+loop0    7:0    0     4K  1 loop /snap/bare/5
+loop1    7:1    0  61.8M  1 loop /snap/core24/2125
+loop2    7:2    0 251.5M  1 loop /snap/firefox/9035
+loop3    7:3    0  90.7M  1 loop /snap/desktop-security-center/207
+loop4    7:4    0 561.1M  1 loop /snap/gnome-46-2404/169
+loop5    7:5    0  91.7M  1 loop /snap/gtk-common-themes/1535
+loop6    7:6    0 188.2M  1 loop /snap/mesa-2404/1836
+loop7    7:7    0  73.8M  1 loop /snap/snap-store/1448
+loop8    7:8    0  38.6M  1 loop /snap/snapd/28255
+loop9    7:9    0  79.9M  1 loop /snap/prompting-client/229
+loop10   7:10   0   804K  1 loop /snap/snapd-desktop-integration/396
+sda      8:0    0   4.3G  1 disk 
+├─sda1   8:1    0   4.3G  1 part /run/media/mukti/Ubuntu 26.10 arm64
+├─sda2   8:2    0     6M  1 part 
+└─sda3   8:3    0   300K  1 part 
+vda    253:0    0    64G  0 disk 
+├─vda1 253:1    0     1G  0 part /boot/efi
+└─vda2 253:2    0  62.9G  0 part /
+
+===== uname -a =====
+Linux mukti-Apple-Virtualization-Generic-Platform 7.3.0-9-generic #9-Ubuntu SMP PREEMPT_DYNAMIC Mon Oct  5 10:26:36 UTC 2026 aarch64 GNU/Linux
+
+===== ls -la ~ =====
+total 80
+drwxr-x--- 17 mukti mukti 4096 Dec  3 14:01 .
+drwxr-xr-x  3 root  root  4096 Dec  3 11:00 ..
+-rw-r--r--  1 mukti mukti  220 Aug 10 15:07 .bash_logout
+-rw-r--r--  1 mukti mukti 3771 Aug 10 15:07 .bashrc
+drwx------ 12 mukti mukti 4096 Dec  3 14:00 .cache
+drwx------ 14 mukti mukti 4096 Dec  3 13:36 .config
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Desktop
+drwxrwxr-x  8 mukti mukti 4096 Dec  3 14:01 DeveloperPortfolio
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Documents
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Downloads
+drwx------  4 mukti mukti 4096 Dec  3 13:33 .local
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Music
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Pictures
+-rw-r--r--  1 mukti mukti  807 Aug 10 15:07 .profile
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Projects
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Public
+drwx------  4 mukti mukti 4096 Dec  3 13:33 snap
+drwx------  2 mukti mukti 4096 Dec  3 13:33 .ssh
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Templates
+drwxr-xr-x  2 mukti mukti 4096 Dec  3 13:33 Videos
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.3  0.5  24000 17952 ?        Ss   13:33   0:06 /usr/lib/systemd/systemd --system --deserialize=41 splash
+root           2  0.0  0.0      0     0 ?        S    13:33   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    13:33   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   13:33   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   13:33   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   13:33   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   13:33   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   13:33   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   13:33   0:00 [kworker/0:0H-kblockd]
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           677M  3.0M  674M   1% /run
+/dev/vda2        62G   12G   48G  20% /
+devtmpfs        1.7G     0  1.7G   0% /dev
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+efivarfs         56K  2.5K   54K   5% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/vda1       1.1G  6.6M  1.1G   1% /boot/efi
+/dev/loop2      252M  252M     0 100% /snap/firefox/9035
+/dev/loop1       62M   62M     0 100% /snap/core24/2125
+/dev/loop0      128K  128K     0 100% /snap/bare/5
+/dev/loop3       91M   91M     0 100% /snap/desktop-security-center/207
+/dev/loop4      562M  562M     0 100% /snap/gnome-46-2404/169
+/dev/loop5       92M   92M     0 100% /snap/gtk-common-themes/1535
+tmpfs           1.7G   24K  1.7G   1% /tmp
+/dev/loop6      189M  189M     0 100% /snap/mesa-2404/1836
+/dev/loop8       39M   39M     0 100% /snap/snapd/28255
+/dev/loop7       74M   74M     0 100% /snap/snap-store/1448
+/dev/loop9       80M   80M     0 100% /snap/prompting-client/229
+/dev/loop10     896K  896K     0 100% /snap/snapd-desktop-integration/396
+tmpfs           339M  2.8M  336M   1% /run/user/1000
+/dev/sda1       4.3G  4.3G     0 100% /run/media/mukti/Ubuntu 26.10 arm64
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.3Gi       186Mi       119Mi       1.2Gi       1.0Gi
+Swap:          3.8Gi       174Mi       3.6Gi
