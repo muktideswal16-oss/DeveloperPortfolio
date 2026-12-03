@@ -1,9 +1,8 @@
-
 # API Interaction Summary
 
 ## What is a REST API?
 
-A REST API allows two applications to communicate over HTTP. The client sends requests such as GET or POST to a URL, and the server returns a response, commonly in JSON format.
+A REST API allows two applications to communicate over HTTP. The client sends requests such as GET or POST, and the server returns data, usually in JSON format.
 
 ## APIs Used
 
@@ -17,18 +16,7 @@ A REST API allows two applications to communicate over HTTP. The client sends re
 
 ## jq Filters Used
 
-Extract selected GitHub profile fields:
+Extract GitHub profile details:
 
 ```bash
 jq '{name, public_repos, followers, created_at}' API/github_profile.json
-```
-
-Count the posts:
-
-```bash
-jq 'length' API/sample_posts.json
-```
-
-## Result
-
-Successfully fetched and saved GitHub profile data and 100 sample posts in JSON format using curl. Used jq to extract and inspect JSON data.
