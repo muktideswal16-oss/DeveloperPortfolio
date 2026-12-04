@@ -1,0 +1,1 @@
+Run `./ShellScripts/sysinfo.sh | tee ShellScripts/sysinfo_output.txt` to capture genuine current output. Machine readings vary; no fake process list is supplied.

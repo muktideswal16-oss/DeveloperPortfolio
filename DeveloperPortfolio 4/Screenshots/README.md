@@ -1,0 +1,1 @@
+Add genuine screenshots: (1) Linux commands, (2) Activity Monitor if required, (3) sysinfo output, (4) backup tests, (5) API/jq output, (6) GitHub repository and live website. Do not submit fabricated evidence.
